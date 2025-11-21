@@ -1,0 +1,22 @@
+clicker_game/
+│
+├── android/          → Code natif Android généré par Flutter
+├── ios/              → Code natif iOS généré par Flutter
+├── linux/            → Build Linux
+├── macos/            → Build macOS
+├── web/              → Version Web de l’application
+├── windows/          → Build Windows
+│
+├── lib/              → Dossier principal contenant le code Flutter
+│   ├── models/       → Classes métier (ex : Upgrade)
+│   │    └── upgrade.dart
+│   │
+│   ├── pages/        → Écrans de l'application
+│   │    ├── game_page.dart        → Interface du jeu (score, clics, upgrades)
+│   │    └── settings_page.dart    → Page d’options (pseudo, mode turbo)
+│   │
+│   ├── game_state.dart → État global du jeu (score, options, upgrades)
+│   └── main.dart        → Fichier principal + configuration du router Provider
+│
+├── pubspec.yaml      → Dépendances du projet (Provider, fonts, assets…)
+└── README.md         → Documentation du projet
